@@ -45,3 +45,7 @@ bb plugin install .
 ```
 
 After editing, rebuild and run `bb plugin reload ideal-computer-use`. To restore the original message display, run `bb plugin disable ideal-computer-use`.
+
+## License
+
+[MIT](LICENSE)
