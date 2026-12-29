@@ -1,0 +1,65 @@
+{
+  "name": "bb-plugin-ideal-computer-use",
+  "version": "0.3.0",
+  "type": "module",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/idealatom/bb-plugin-ideal-computer-use.git"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "build": "bb plugin build"
+  },
+  "keywords": [
+    "bb-plugin",
+    "codex",
+    "computer-use",
+    "browser-complete",
+    "browser-automation",
+    "desktop-automation",
+    "tool-calls",
+    "screenshots"
+  ],
+  "engines": {
+    "bb": ">=0.52",
+    "bbPluginSdk": ">=0.6.255"
+  },
+  "bb": {
+    "name": "Ideal Computer Use",
+    "description": "Turn raw ::browser-complete lines into a history of Codex actions. See which app the agent checked, what failed and why.",
+    "branding": {
+      "icon": "Laptop"
+    },
+    "server": "./server.ts",
+    "host": "./host.ts",
+    "app": "./app.tsx",
+    "skills": []
+  },
+  "bbMarketplace": {
+    "category": "thread-content",
+    "secondaryCategories": ["agents-and-providers"],
+    "screenshots": ["./screenshots/overview.png"]
+  },
+  "dependencies": {
+    "acorn": "^8.15.0",
+    "acorn-walk": "^8.3.4",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.255",
+    "@testing-library/react": "^16.3.3",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "cron-parser": "^5.5.0",
+    "hono": "^4.11.9",
+    "typescript": "^5.7.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "jsdom": "^26.1.0",
+    "vitest": "^3.2.7"
+  }
+}
